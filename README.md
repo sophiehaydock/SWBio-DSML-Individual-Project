@@ -1,4 +1,4 @@
-# Human cytomegalovirus Merlin genome analysis
+# Human cytomegalovirus (HCMV) Strain Merlin Genome Analysis
 
 ## Introduction 
 This python script was created as part of the Data Science and Machine Learning taught module of the SWBio DTP. This script analyses the genome sequence of human cytomegalovirus strain Merlin, obtained from the National Centre for Biotechnology Information (NCBI) database. This script explores the genomic statistics including genome length, nucleotide composition, and base pair content. Additionally, this script assesses restriction enzyme sites for EcoRV, HindIII, and BamHI within the Merlin genome. As part of this, the fragment sizes, locations, and lengths are also calculated for each of the enzymes. 
